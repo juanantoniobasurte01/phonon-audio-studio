@@ -1,0 +1,6 @@
+# Interfaz y descarga inicial de modelos (Python 3.11)
+customtkinter==6.0.0
+imageio-ffmpeg==0.6.0
+Pillow==13.0.0
+ptts==0.7.1
+huggingface-hub==2.4.0

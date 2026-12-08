@@ -1,0 +1,37 @@
+# Entornos y archivos locales
+entorno/
+entorno-ia/
+__pycache__/
+*.py[cod]
+.cache/
+.env
+.env.*
+!.env.example
+
+# Modelos, voces y motor de terceros descargados durante la instalación
+modelo/
+qwen-modelo/
+voices/
+seed-vc/
+
+# Archivos de audio y vídeo personales o generados
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.wma
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+conversion-*/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

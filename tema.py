@@ -1,0 +1,13 @@
+"""Paleta compartida de la aplicación."""
+FONDO = '#1b1512'
+PANEL = '#2a201b'
+SUPERFICIE = '#211915'
+BORDE = '#584337'
+CONTROLES = '#49372c'
+CONTROLES_HOVER = '#624a39'
+ACENTO = '#b8784d'
+ACENTO_HOVER = '#985d39'
+TEXTO = '#f6eadb'
+SECUNDARIO = '#c4ad99'
+ATENUADO = '#a58b78'
+DESTACADO = '#e3b38d'

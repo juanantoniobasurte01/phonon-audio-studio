@@ -1,0 +1,16 @@
+# Motor de clonación y voz expresiva (Python 3.11; NVIDIA CUDA 12.8)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+torchaudio==2.7.1+cu128
+qwen-tts==0.1.1
+transformers==4.57.3
+huggingface-hub==0.36.2
+accelerate==1.12.0
+numpy==2.4.6
+librosa==0.11.0
+soundfile==0.14.0
+munch==4.0.0
+einops==0.8.0
+descript-audio-codec==1.0.0
+hydra-core==1.3.8
+PyYAML==6.0.3
